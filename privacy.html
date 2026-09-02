@@ -4,24 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Kiro</title>
-<meta name="description" content="Kiro privacy policy: your drives never leave your iPhone. No account, no analytics, no data collection.">
+<meta name="description" content="Kiro privacy policy for iPhone and Android: your drives stay on your phone. No account, no analytics, no data collection.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site">
-  <div class="logo">M</div>
+  <div class="logo">K</div>
   <div class="brand"><a href="index.html">Kiro</a></div>
 </header>
 
 <main class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="small">Effective August 6, 2026 · Honey Badger Labs LLC</p>
+  <p class="small">Effective September 1, 2026 · Honey Badger Labs LLC · Applies to Kiro for iPhone and Kiro for Android</p>
 
   <div class="card">
     <p style="margin:0"><strong>The short version:</strong> Kiro has no user accounts, no servers, and no analytics.
-    Your trips, routes, and locations are recorded and stored only on your iPhone. We cannot see your data, and we never
-    sell or share it — because we never receive it.</p>
+    Your trips, routes, and locations are recorded and stored only on your phone. We cannot see your data, and we never
+    sell or share it — because we never receive it. This is true of both the iPhone and the Android app.</p>
   </div>
 
   <h2>Information we collect</h2>
@@ -29,29 +29,42 @@
   information from Kiro. There is no sign-up, no login, and no account. Kiro operates no backend service.</p>
 
   <h2>Information Kiro stores on your device</h2>
-  <p>To do its job, the app records the following <em>locally on your iPhone</em>, in the app's private storage:</p>
+  <p>To do its job, the app records the following <em>locally on your phone</em>, in the app's private storage:</p>
   <ul>
-    <li><strong>Trip records</strong> — start and end time, distance, category (business, personal, commute, medical,
+    <li><strong>Trip records</strong> — start and end time, distance, category (business, personal, medical,
       charity), and any purpose note you type.</li>
     <li><strong>Location data</strong> — GPS coordinates recorded during an active drive, used to measure distance and
       draw your route.</li>
-    <li><strong>Motion activity</strong> — used only to tell driving apart from walking so tracking can start and stop
-      itself and save battery. It is evaluated on device and not retained.</li>
+    <li><strong>Motion and activity</strong> — used only to tell driving apart from walking so tracking can start and stop
+      itself and save battery. It is evaluated on device and not retained. On iPhone this is Core Motion; on Android it
+      is the Activity Recognition API.</li>
     <li><strong>Your settings</strong> — mileage rates, work hours, and destinations you have classified before, which
       power on-device category suggestions.</li>
   </ul>
   <p>This data stays on the device. Deleting the app deletes all of it. Individual trips can be deleted in the app at
   any time.</p>
 
-  <h2>Apple services the app relies on</h2>
-  <p>Kiro sends nothing to Honey Badger Labs LLC, but two features use Apple's built-in services, which are governed
-  by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> rather than ours:</p>
+  <h2>Background location</h2>
+  <p>Kiro asks for permission to use your location <strong>in the background</strong> — “Always” on iPhone, “Allow all the
+  time” on Android. This is what makes automatic logging possible: a drive has to be detected and recorded without you
+  opening the app, because nobody can safely start a recording while driving. Location is used only while a drive is in
+  progress. On Android the recording runs in a foreground service with an ongoing notification, so you can always see
+  when it is active. The rest of the time GPS is off and the app waits on low-power movement signals.</p>
+  <p>You can decline background access and still use Kiro — drives then have to be started and stopped by hand.</p>
+
+  <h2>Platform services the app relies on</h2>
+  <p>Kiro sends nothing to Honey Badger Labs LLC. Two features do rely on services built into your phone's operating
+  system, and those requests are governed by the platform vendor's privacy policy rather than ours:</p>
   <ul>
-    <li><strong>Maps</strong> — when you open a trip and view its route, Apple Maps loads map imagery for that area.</li>
+    <li><strong>Maps</strong> — when you view a route, the map imagery for that area is loaded by
+      <a href="https://www.apple.com/legal/privacy/">Apple Maps</a> on iPhone, or the
+      <a href="https://policies.google.com/privacy">Google Maps SDK</a> on Android.</li>
     <li><strong>Reverse geocoding</strong> — to label a trip with a street address instead of raw coordinates, the
-      device asks Apple to convert coordinates into an address.</li>
+      device asks Apple (iPhone) or Google (Android) to convert coordinates into an address.</li>
   </ul>
-  <p>These requests are made by iOS on your device. Honey Badger Labs LLC receives no copy of them.</p>
+  <p>These requests are made by your device, not by us, and Honey Badger Labs LLC receives no copy of them. We want to
+  be plain about what this means: to draw a map or name a street, some coordinates do leave your phone — they go to
+  Apple or Google, never to us. Everything Kiro itself keeps stays on the device.</p>
 
   <h2>Sharing and exports</h2>
   <p>Kiro can generate CSV and PDF mileage reports. These are created on your device and go nowhere until you
@@ -64,17 +77,20 @@
   reporting service. The app does not use the Advertising Identifier and does not track you across apps or websites.</p>
 
   <h2>Purchases</h2>
-  <p>If Kiro offers an optional paid upgrade, purchases are processed entirely by Apple through the App Store. We
-  never see or handle your payment details. Apple provides us only anonymous, aggregate sales reporting.</p>
+  <p>Kiro Pro is an optional paid subscription. Purchases are processed entirely by Apple through the App Store, or by
+  Google through Google Play. We never see or handle your payment details. The stores provide us only anonymous,
+  aggregate sales reporting.</p>
 
   <h2>Children</h2>
   <p>Kiro is a business-expense tool intended for adults and is not directed to children under 13. We do not
   knowingly collect information from children — or, as described above, from anyone.</p>
 
-  <h2>Your rights</h2>
+  <h2>Your rights, and deleting your data</h2>
   <p>Because your data never leaves your device, you already hold it exclusively. You can view, edit, export, or
-  delete any of it from within the app, and remove all of it by deleting the app. There is no account for us to close
-  and no server-side copy for us to erase.</p>
+  delete any of it from within the app, and remove all of it by uninstalling the app.</p>
+  <p>There is no account to close and no server-side copy to erase, so there is no deletion request to send us — we
+  hold nothing about you. If you would like that confirmed in writing for your records, email
+  <a href="mailto:chief@hbadgerlabs.com">chief@hbadgerlabs.com</a> and we will say so.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the revised version will be posted here with a new effective date. Material changes will

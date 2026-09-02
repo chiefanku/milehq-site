@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — Kiro</title>
-<meta name="description" content="Help and contact for Kiro, the private automatic mileage tracker for iPhone.">
+<meta name="description" content="Help and contact for Kiro, the private automatic mileage tracker for iPhone and Android.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="site">
-  <div class="logo">M</div>
+  <div class="logo">K</div>
   <div class="brand"><a href="index.html">Kiro</a></div>
 </header>
 
@@ -20,7 +20,7 @@
   you, usually within one business day.</p>
 
   <div class="card">
-    <p style="margin:0"><strong>Reporting a tracking problem?</strong> Please include your iPhone model, iOS version,
+    <p style="margin:0"><strong>Reporting a tracking problem?</strong> Please include your phone model and OS version,
     the date and rough time of the drive, and what you expected versus what Kiro recorded. Since trip data stays on
     your device, we can't look it up — your description is what we work from.</p>
   </div>
@@ -28,15 +28,21 @@
   <h2>Common questions</h2>
 
   <h3>Drives aren't detected automatically</h3>
-  <p>Automatic detection needs <strong>Always</strong> location access. Open iOS Settings → Privacy &amp; Security →
-  Location Services → Kiro and choose <em>Always</em>, with Precise Location on. Also enable Motion &amp; Fitness,
-  which is how Kiro tells driving apart from walking. Then confirm "Automatic drive detection" is on in the app's
-  Settings tab. Detection starts a few minutes into a drive by design — it waits until it is confident you are
-  actually driving rather than walking, so short trips under about a quarter mile may not register.</p>
+  <p><strong>On iPhone:</strong> automatic detection needs <strong>Always</strong> location access. Open Settings →
+  Privacy &amp; Security → Location Services → Kiro and choose <em>Always</em>, with Precise Location on. Also enable
+  Motion &amp; Fitness, which is how Kiro tells driving apart from walking.</p>
+  <p><strong>On Android:</strong> three things have to be set, and the third is the one that catches people out.
+  Location must be <em>Allow all the time</em> with precise location on; <em>Physical activity</em> must be allowed;
+  and battery usage for Kiro must be set to <em>Unrestricted</em>. If battery optimisation is left on, Android will
+  close Kiro mid-drive to save power and the rest of the trip is simply lost — with every permission still reading as
+  granted. Kiro's Settings screen shows all three and links straight to whichever one is missing.</p>
+  <p>Then confirm "Automatic drive detection" is on in the app's Settings tab. Detection starts a few minutes into a
+  drive by design — it waits until it is confident you are actually driving rather than walking, so short trips under
+  about a quarter mile may not register.</p>
 
   <h3>Does it drain my battery?</h3>
-  <p>GPS runs only during an actual drive. The rest of the time Kiro uses the iPhone's low-power significant-location
-  and visit monitoring, which costs very little. When you park, Kiro waits five minutes, finalizes the trip, and
+  <p>GPS runs only during an actual drive. The rest of the time Kiro waits on low-power movement signals — significant
+  location and visit monitoring on iPhone, activity-recognition transitions on Android — which cost very little. When you park, Kiro waits five minutes, finalizes the trip, and
   powers GPS back down.</p>
 
   <h3>A trip's distance looks wrong</h3>
@@ -54,12 +60,16 @@
   them in the Settings tab if you need different figures.</p>
 
   <h3>Can I use it with CarPlay?</h3>
-  <p>Yes. Plug in your iPhone and Kiro appears on the car screen, where you can start and end drives, see the day's
+  <p>On iPhone, yes. Plug in and Kiro appears on the car screen, where you can start and end drives, see the day's
   totals, and classify recent trips. Siri also works hands-free: "Start a drive in Kiro."</p>
+  <p>There is no Android Auto version, and there will not be one: Android Auto only admits navigation, parking, IoT
+  and weather apps, and a mileage log is none of those. Nothing is lost — Android detects and records drives without
+  the car screen, which is the part that matters.</p>
 
   <h3>Where is my data stored? Can I sync it?</h3>
-  <p>Everything is stored only on your iPhone — there is no account and no cloud copy, which is why nobody but you can
-  read it. That also means it does not sync between devices today, and deleting the app deletes your trips. Export a
+  <p>Everything is stored only on your phone — there is no account and no cloud copy, which is why nobody but you can
+  read it. That also means it does not sync between devices or between iPhone and Android today, and uninstalling the
+  app deletes your trips. Export a
   CSV or PDF before deleting or switching phones if you want to keep your records.</p>
 
   <h3>Deleting your data</h3>
