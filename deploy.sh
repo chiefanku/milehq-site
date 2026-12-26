@@ -16,6 +16,8 @@ PROJECT=milehq
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 DIST="$ROOT/.work/dist"
 
+# Token lives in ~/.bash_profile; read it from there so launchd jobs and old sessions get the current one.
+eval "$(grep '^export CLOUDFLARE_API_TOKEN=' "$HOME/.bash_profile" 2>/dev/null)"
 : "${CLOUDFLARE_API_TOKEN:?CLOUDFLARE_API_TOKEN is not set}"
 
 # Ship a clean tree — no .git, no workflow files, no scratch.
