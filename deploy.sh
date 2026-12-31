@@ -20,6 +20,11 @@ DIST="$ROOT/.work/dist"
 eval "$(grep '^export CLOUDFLARE_API_TOKEN=' "$HOME/.bash_profile" 2>/dev/null)"
 : "${CLOUDFLARE_API_TOKEN:?CLOUDFLARE_API_TOKEN is not set}"
 
+# Wrangler needs Node 22.19+, and unattended shells may default to an older one.
+for bin in "$HOME"/.nvm/versions/node/v22*/bin; do
+  if [ -d "$bin" ]; then PATH="$bin:$PATH"; fi
+done
+
 # Ship a clean tree — no .git, no workflow files, no scratch.
 rm -rf "$DIST"
 mkdir -p "$DIST"
